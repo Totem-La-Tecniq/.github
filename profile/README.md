@@ -27,7 +27,7 @@ Creamos tecnología que conecta, suma y cobra sentido cuando se construye en con
 Cada bloque que sumamos se convierte en algo que puedes explorar.  
 Te invitamos a recorrer los proyectos que ya están en pie. 🧭🏗️
 
-👉 [Visita nuestro sitio de proyectos](https://totem-la-teqniq.github.io/sites/)
+👉 [Visita nuestro sitio de proyectos](https://totem-la-tecniq.github.io/sites/)
 
 ---
 
