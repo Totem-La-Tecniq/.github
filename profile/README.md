@@ -68,17 +68,13 @@ Comunidad y transferencia de conocimiento.
 - Documentación y divulgación.
 - Intercambio de conocimientos.
 
-## Fundador y dirección tecnológica
+## Origen y dirección
 
-**Luis Enrique González Delgado**
+**[Luis Enrique González Delgado](https://github.com/LuisEnGode)**
 
-Founder & Technology Lead
+Fundador de Totem La Tecniq.
 
-Ingeniero de Sistemas y Magíster en Métodos Matemáticos y Simulación Numérica, con experiencia en desarrollo de software y docencia universitaria.
-
-Su liderazgo integra la dirección tecnológica, la facilitación ágil, la arquitectura de software, la programación y el emprendimiento tecnológico.
-
-[Perfil profesional en GitHub](https://github.com/LuisEnGode)
+*Ingeniería, investigación y creatividad al servicio de una visión compartida.*
 
 ## Nuestros proyectos
 
